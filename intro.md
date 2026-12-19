@@ -1,4 +1,4 @@
-1. Introduction to C language
+Introduction to C language
 What is C?
 C is a general-purpose programming language originally developed by Dennis Ritchie at Bell Labs in the early 1970s.
 
@@ -19,3 +19,35 @@ C is still heavily used in real-world software development.
 - System utilities: Command-line tools and applications that interact closely with the operating system.
 - Game development: Performance-critical engines, libraries and low-level game systems.
 Learning C isn't just about learning another programming language. It's about understanding the foundations of programming.
+
+We're going to create a small simulated computer terminal that looks like an old-school computer access system.
+
+When the program starts, it will display a system initialization message, simulate a loading sequence, and ask the user to enter an access code.
+
+If the correct code is entered, the system will grant access and display some fictional system information, including CPU status, memory status and network connectivity.
+
+It will also generate a random hexadecimal security key before terminating the session.
+
+If the password is incorrect, the system will display an access-denied message and trigger a simulated security alert.
+
+Finally, the application will display a shutdown sequence before exiting.
+What will we learn?
+
+C concept	How we'll use it
+
+#include	Import standard libraries
+
+#define	Define a constant
+Variables	Store the access code
+Functions	Organize reusable operations
+Pointers	Process strings character by character
+Loops	    Simulate loading and typing effects
+Conditions	Validate the password
+scanf()	    Read user input
+printf()	Display formatted output
+rand()	    Generate a random security key
+time()	    Seed the random number generator
+Preprocessor directives	Handle Windows and Unix-like systems
+system()	 Clear the terminal
+
+That's quite a lot of fundamental C concepts packed into one relatively small program.
