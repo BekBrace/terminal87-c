@@ -1,4 +1,5 @@
 Introduction to C language
+
 What is C?
 C is a general-purpose programming language originally developed by Dennis Ritchie at Bell Labs in the early 1970s.
 
@@ -44,8 +45,10 @@ Functions	Organize reusable operations
 Pointers	Process strings character by character
 ------------------------------------------------
 >> Important note for beginners about pointers:
+>> 
 >> A pointer is a variable that stores the memory address of another variable instead of a direct value.
 You declare it with * (like int *p = &x;), using & to grab a variable's address and *p to read or change the value stored there.
+
 Pointers let functions modify original variables directly, work with arrays, and manage dynamic memory at runtime.
 
 
